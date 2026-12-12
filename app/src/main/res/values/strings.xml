@@ -345,10 +345,6 @@
     <string name="discover_tags_tag_item_toggle_success" translatable="false">%1$s toggled, safe=%2$b</string>
     <string name="discover_tags_order_by_recent">Recent activity</string>
     <string name="discover_tags_order_by_popular">Popularity</string>
-    <plurals name="discover_tags_tag_item_post_count">
-        <item quantity="one">%1$d post</item>
-        <item quantity="other">%1$d posts</item>
-    </plurals>
     <string name="discover_posts">Posts</string>
     <string name="coming_soon">Coming soon!</string>
     <string name="post_types">Post types</string>
